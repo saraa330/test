@@ -1,0 +1,8 @@
+sa.zip
+
+*.zip
+
+*.log
+!s_log.log
+
+my_files/*
